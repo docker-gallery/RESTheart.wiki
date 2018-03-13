@@ -1,4 +1,4 @@
-# Using API by Example
+# Using API by Examples
 
 #### [Create _appdb_ database](Create-appdb-database)
 #### [Create _person_ collection on _appdb_ database](Create-person-collection-on-appdb-database)
