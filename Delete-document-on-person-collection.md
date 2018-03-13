@@ -1,3 +1,5 @@
+### Delete document on _person_ collection
+
 #### Request
 ```
 curl -i -X DELETE \
