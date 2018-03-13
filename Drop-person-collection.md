@@ -1,3 +1,5 @@
+### Drop _person_ collection
+
 #### Request
 ```
 curl -i -X DELETE \
