@@ -1,4 +1,5 @@
 ### Drop _appdb_ database
+
 #### Request
 ```
 curl -i -X DELETE \
